@@ -1,0 +1,7 @@
+*
+!/.gitignore
+!/README.md
+!/tests/
+!/tests/TEST_00[1-8]_*.md
+!/reviews/
+!/reviews/REVIEW_TEST_00[1-8]*.md
